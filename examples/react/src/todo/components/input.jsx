@@ -1,6 +1,6 @@
 import { useCallback } from "react";
 
-export function Input({ onSubmit, placeholder, label, defaultValue, onBlur, editing = false }) {
+export function Input({ onSubmit, onCancel, placeholder, label, defaultValue, onBlur, editing = false }) {
     const handleBlur = useCallback(
         (e) => {
             if (!onBlur) return;
@@ -12,6 +12,10 @@ export function Input({ onSubmit, placeholder, label, defaultValue, onBlur, edit
 
     const handleKeyDown = useCallback(
         (e) => {
+            if (editing && e.key === "Escape") {
+                onCancel();
+                return;
+            }
             if (e.key !== "Enter") return;
             const value = e.target.value.trim();
             // For new-todo, ignore empty submits. For edit, an empty
@@ -22,7 +26,7 @@ export function Input({ onSubmit, placeholder, label, defaultValue, onBlur, edit
             // about to unmount so leave it alone.
             if (!editing) e.target.value = "";
         },
-        [onSubmit, editing]
+        [onSubmit, onCancel, editing]
     );
 
     return (

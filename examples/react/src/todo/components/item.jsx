@@ -54,6 +54,7 @@ export const Item = memo(function Item({ todo, dispatch }) {
                 <Input
                     editing
                     onSubmit={commitEdit}
+                    onCancel={() => setIsWritable(false)}
                     onBlur={commitEdit}
                     label="Edit todo"
                     defaultValue={title}
