@@ -870,6 +870,10 @@ Cypress._.times(N, () => {
         .find('.edit')
         .type('{selectall}{backspace}foo{esc}')
 
+        cy.get(selectors.todoItems).eq(1).should('not.have.class', 'editing')
+        cy.get(selectors.todoItems).eq(1).find('.edit').should('not.exist')
+        cy.get(selectors.newTodo).click()
+
         visibleTodos().eq(0).should('contain', TODO_ITEM_ONE)
         visibleTodos().eq(1).should('contain', TODO_ITEM_TWO)
         visibleTodos().eq(2).should('contain', TODO_ITEM_THREE)
