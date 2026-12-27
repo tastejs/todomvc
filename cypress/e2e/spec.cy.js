@@ -37,6 +37,7 @@ if (!framework) {
 // occasionally use web/ or public/.
 const frameworkFolders = {
   ampersand: 'ampersand/',
+  backbone_marionette: 'backbone_marionette/dist',
   angular: 'angular/dist/browser',
   'angular-dart': 'angular-dart/web',
   'chaplin-brunch': 'chaplin-brunch/public',
@@ -59,7 +60,6 @@ const getExampleFolder = framework => frameworkFolders[framework] || framework
 const noLocalStorageCheck = {
   angular: true,
   backbone: true,
-  backbone_marionette: true,
   backbone_require: true,
   enyo_backbone: true,
   exoskeleton: true,
