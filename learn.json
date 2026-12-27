@@ -850,48 +850,28 @@
 		}]
 	},
 	"marionettejs": {
-		"name": "Backbone.Marionette",
-		"description": "Marionette simplifies your Backbone application code with robust views and architecture solutions.",
+		"name": "Marionette 5",
+		"description": "Marionette organizes interfaces into Views. A Region manages a child View, and a CollectionView keeps its rows in sync with a collection.",
 		"homepage": "marionettejs.com",
 		"examples": [{
-			"name": "Example Basic Marionette",
-			"url": "examples/backbone_marionette"
+			"name": "Marionette 5.3",
+			"url": "examples/backbone_marionette/dist",
+			"source_url": "examples/backbone_marionette"
 		}],
 		"link_groups": [{
 			"heading": "Official Resources",
 			"links": [{
-				"name": "Docs",
-				"url": "http://marionettejs.com/docs/current/"
+				"name": "Quick start",
+				"url": "https://github.com/marionettejs/marionette/blob/v5.3.0/docs/quick-start.md"
 			}, {
-				"name": "Gitter",
-				"url": "https://gitter.im/marionettejs/backbone.marionette"
+				"name": "View",
+				"url": "https://github.com/marionettejs/marionette/blob/v5.3.0/docs/api/view.md"
 			}, {
-				"name": "YouTube - Dancing with Marionette",
-				"url": "https://www.youtube.com/channel/UC6dVRPnSACav2AYB5XG7BZw"
+				"name": "CollectionView",
+				"url": "https://github.com/marionettejs/marionette/blob/v5.3.0/docs/api/collection-view.md"
 			}, {
-				"name": "Marionette Inspector",
-				"url": "http://marionettejs.com/inspector/"
-			}, {
-				"name": "MarionetteJS on GitHub",
-				"url": "https://github.com/marionettejs/backbone.marionette"
-			}]
-		}, {
-			"heading": "Articles and Guides",
-			"links": [{
-				"name": "Marionette 101",
-				"url": "https://www.youtube.com/watch?v=7yZKsgKxziw"
-			}, {
-				"name": "Marionette - The Backbone Framework",
-				"url": "https://www.youtube.com/watch?v=EvQnntaqVdE"
-			}]
-		}, {
-			"heading": "Community",
-			"links": [{
-				"name": "Backbone.Marionette on Stack Overflow",
-				"url": "http://stackoverflow.com/questions/tagged/backbone.marionette"
-			}, {
-				"name": "Backbone.Marionette on Twitter",
-				"url": "http://twitter.com/marionettejs"
+				"name": "Marionette on GitHub",
+				"url": "https://github.com/marionettejs/marionette"
 			}]
 		}]
 	},

@@ -1,13 +1,23 @@
 {
-  "private": true,
-  "dependencies": {
-    "backbone": "^1.3.3",
-    "backbone.localstorage": "^1.1.6",
-    "backbone.marionette": "^3.0.0",
-    "backbone.radio": "^2.0.0",
-    "jquery": "^1.11.2",
-    "todomvc-app-css": "^2.1.0",
-    "todomvc-common": "^1.0.1",
-    "underscore": "^1.6.0"
-  }
+	"name": "todomvc-marionette",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": "^22.22.2 || >=24.15.0"
+	},
+	"scripts": {
+		"dev": "vite src",
+		"build": "vite build src --base=./ --minify=false --outDir ../dist --emptyOutDir",
+		"serve": "vite preview"
+	},
+	"dependencies": {
+		"@mnjs/data": "5.3.0",
+		"@mnjs/html": "2.0.0",
+		"marionette": "5.3.0",
+		"todomvc-app-css": "2.4.3",
+		"todomvc-common": "1.0.5"
+	},
+	"devDependencies": {
+		"vite": "8.3.2"
+	}
 }
