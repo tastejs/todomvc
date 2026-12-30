@@ -20,7 +20,8 @@
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "test": "start-server-and-test server http://localhost:8000 cy:run",
-    "test:all": "start-server-and-test server http://localhost:8000 \"node tests/cya.js\""
+    "test:all": "start-server-and-test server http://localhost:8000 \"node tests/cya.js\"",
+    "test:longmemory": "node --test tests/longmemory.test.js"
   },
   "dependencies": {
     "express": "^5.2.1"
@@ -29,5 +30,8 @@
     "cypress": "^15.14.2",
     "minimist": "^1.2.8",
     "start-server-and-test": "^3.0.2"
+  },
+  "optionalDependencies": {
+    "longmemory": "^2.1.6"
   }
 }
